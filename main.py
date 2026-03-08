@@ -61,3 +61,5 @@ window = webview.create_window(
     height=500,
     js_api=api,
 )
+
+webview.start()
