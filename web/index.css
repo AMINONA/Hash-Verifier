@@ -1,0 +1,314 @@
+<<<<<<< HEAD
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin:0;
+    padding:40px;
+    box-sizing:border-box;
+
+    background:#0f172a;
+    font-family:Arial, Helvetica, sans-serif;
+    color:white;
+
+    display:flex;
+    flex-direction:column;
+
+    height:100vh;
+
+    gap: 15px;
+}
+
+h1{
+    margin-bottom:25px;
+    text-align: center;
+}
+
+/* Div du bouton de sélection de fichier */
+
+#File_button_container1{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /* background-color: rgba(188, 188, 188, 0.353); */
+    margin: 20px 0;
+}
+
+#file_button_container2{
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    /* background-color: #f52a2a; */
+}
+
+
+
+/* -----Container pour les hash----- */
+.hash_container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 20px;
+    justify-content: space-evenly;
+}
+
+.hash_calculated{
+    display: flex;
+    flex-direction: column;
+    flex: 1;            /* allow to grow and fill available space */
+    min-width: 0;       /* prevent overflowing flex children */
+    margin-right: 20px; /* space between the two hash sections */
+}
+
+.hash_expected{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+}
+
+/* -----fin de container pour les hash----- */
+
+#sha256_container{
+    margin-top: 0px;
+}
+
+.hash_valid{
+    border:3px solid #22c55e; /* vert */
+}
+
+.hash_invalid{
+    border:3px solid #ef4444; /* rouge */
+}
+
+
+#fileInput{
+    color:#1e293b;
+}
+
+#fileButton{
+    margin: 0;
+}
+
+#fileName{
+    margin: 0;
+    margin-left: 10px;
+}
+
+label{
+    /* display: block; */
+    text-align: left;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+.calculated_hash{
+    box-sizing: border-box;
+    width:100%;
+    padding:10px;
+    margin-top:2px;
+    border-radius:8px;
+    background: white;
+    color:#757575;
+    font-family: Arial, sans-serif;
+    font-size: 13.3333px;
+    font-weight: 400;
+    text-align: start;
+    white-space: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none; /* Firefox */
+}
+
+.hash_expected::placeholder{
+    color: #757575;
+}
+
+button{
+    background:#3b82f6;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#2563eb;
+}
+
+input{
+    box-sizing: border-box;
+    width:100%;
+    padding:10px;
+    margin-top:2px;
+    border-radius:8px;
+    border:none;
+    color: #757575;
+}
+
+.hash_expected:focus{
+    outline: none;
+}
+
+.calculated_hash:focus{
+    outline: none;
+=======
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin:0;
+    padding:40px;
+    box-sizing:border-box;
+
+    background:#0f172a;
+    font-family:Arial, Helvetica, sans-serif;
+    color:white;
+
+    display:flex;
+    flex-direction:column;
+
+    height:100vh;
+
+    gap: 15px;
+}
+
+h1{
+    margin-bottom:25px;
+    text-align: center;
+}
+
+/* Div du bouton de sélection de fichier */
+
+#File_button_container1{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /* background-color: rgba(188, 188, 188, 0.353); */
+    margin: 20px 0;
+}
+
+#file_button_container2{
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    /* background-color: #f52a2a; */
+}
+
+
+
+/* -----Container pour les hash----- */
+.hash_container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 20px;
+    justify-content: space-evenly;
+}
+
+.hash_calculated{
+    display: flex;
+    flex-direction: column;
+    flex: 1;            /* allow to grow and fill available space */
+    min-width: 0;       /* prevent overflowing flex children */
+    margin-right: 20px; /* space between the two hash sections */
+}
+
+.hash_expected{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+}
+
+/* -----fin de container pour les hash----- */
+
+#sha256_container{
+    margin-top: 0px;
+}
+
+.hash_valid{
+    border:3px solid #22c55e; /* vert */
+}
+
+.hash_invalid{
+    border:3px solid #ef4444; /* rouge */
+}
+
+
+#fileInput{
+    color:#1e293b;
+}
+
+#fileButton{
+    margin: 0;
+}
+
+#fileName{
+    margin: 0;
+    margin-left: 10px;
+}
+
+label{
+    /* display: block; */
+    text-align: left;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+.calculated_hash{
+    box-sizing: border-box;
+    width:100%;
+    padding:10px;
+    margin-top:2px;
+    border-radius:8px;
+    background: white;
+    color:#757575;
+    font-family: Arial, sans-serif;
+    font-size: 13.3333px;
+    font-weight: 400;
+    text-align: start;
+    white-space: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none; /* Firefox */
+}
+
+.hash_expected::placeholder{
+    color: #757575;
+}
+
+button{
+    background:#3b82f6;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#2563eb;
+}
+
+input{
+    box-sizing: border-box;
+    width:100%;
+    padding:10px;
+    margin-top:2px;
+    border-radius:8px;
+    border:none;
+    color: #757575;
+}
+
+.hash_expected:focus{
+    outline: none;
+}
+
+.calculated_hash:focus{
+    outline: none;
+>>>>>>> b0ee94f23cebc623fb99ce9034116fad72315162
+}
