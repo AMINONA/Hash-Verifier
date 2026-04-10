@@ -13,5 +13,8 @@ dist/
 # Windows
 Thumbs.db
 
-# build
+# Build
 build.bat
+
+# Release
+HashVerifierV1.exe
