@@ -8,7 +8,7 @@ HashVerifier est un utilitaire permettant de calculer et comparer les empreintes
 
 Il propose une interface graphique simple pour sélectionner les fichiers et consulter les résultats.
 
-<img width="721" height="600" alt="image" src="https://github.com/user-attachments/assets/4bd9199d-dfad-4019-a5ed-a172026aa3a7" />
+<img width="504" height="420" alt="image" src="https://github.com/user-attachments/assets/4bd9199d-dfad-4019-a5ed-a172026aa3a7" />
 
 
 ## Auteur
